@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-bt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>jogo de adivinhaçãp</title>
+    <link rel="stylesheet" href="a.css">
+
+</head>
+<body>
+ 
+
+    <div id="home">
+        <h2>Jogo das Perguntas</h2>
+
+        <ol>
+            <li>O computador escolhe um número secreto aleatório dentro de um intervalo definido.</li>
+            <li>O jogador deve tentar descobrir qual é o número secreto.</li>
+            <li>A cada tentativa, o jogador informa um número.</li>
+            <li>Se o número informado for menor que o número secreto, o jogo exibirá uma dica informando que o número secreto é maior.</li>
+            <li>Se o número informado for maior que o número secreto, o jogo exibirá uma dica informando que o número secreto é menor.</li>
+            <li>O jogador continua fazendo tentativas até acertar o número secreto.</li>
+            <li>Quando o jogador acertar, o jogo exibirá uma mensagem de vitória.</li>
+        
+        </ol>
+
+        <button id="comecar">Começar</button>
+    </div>
+
+    <div id="atividade">
+
+        <input
+            type="number"
+            id="chute"
+            placeholder="Digite seu chute"
+        >
+
+        <button id="chutar">Chutar</button>
+
+        <div id="resultado">
+            <div id="res">
+                <p id="mensagem"></p>
+                <p id="dicas"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="fim">
+        <h2 id= 'h2'></h2>
+        <p id="resultadoFinal"></p>
+    </div>
+
+    <script src="a.js"></script>
+
+
+
+
+</body>
+</html>
